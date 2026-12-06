@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>关于 | 城市微观察 · 武汉 24 小时</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="index.html">城市微观察<small>WUHAN · 24H</small></a>
+      <ul class="nav-links">
+        <li><a href="index.html">主页</a></li>
+        <li><a href="morning.html">清晨·过早</a></li>
+        <li><a href="noon.html">午后·校园</a></li>
+        <li><a href="dusk.html">黄昏·江滩</a></li>
+        <li><a href="night.html">深夜·灯火</a></li>
+        <li><a href="about.html" class="active">关于</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="section container">
+    <div class="reveal">
+      <div class="eyebrow">ABOUT · 设计说明</div>
+      <h2 class="section-title">关于这个站点</h2>
+      <p class="section-sub">《城市微观察 · 武汉 24 小时》是一份个人网页设计作业。它不追求宏大的城市介绍，而是以"一天的时间"为线索，用四个时段、一组实景照片，记录身边这座城的日常之美。</p>
+    </div>
+
+    <div class="rule reveal"><span>· 设计思路 ·</span></div>
+
+    <div class="split reveal">
+      <div class="figure">
+        <img src="images/oldlane.jpg" alt="昙华林红砖拱门与小店、盆栽茶桌">
+        <p class="caption">▲ 昙华林的老巷，红砖拱门与生活气息</p>
+      </div>
+      <div class="prose">
+        <div class="eyebrow">CONCEPT</div>
+        <h2>为什么是"24 小时"</h2>
+        <p>一座城市最动人的不是地标清单，而是时间流过它时留下的细节。我们把一天切成清晨、午后、黄昏、深夜四段，光线从暖橙走到深蓝，情绪也从热闹走到安静。</p>
+        <p>页面配色随之昼夜渐变：清晨暖橙、午后青绿、黄昏金橙、深夜靛蓝，让读者在翻页时能感受到天色的变化。整体走"电影胶片"的质感，用衬线标题、留白和分隔线营造精致、耐看的阅读节奏。</p>
+      </div>
+    </div>
+
+    <div class="split reverse reveal">
+      <div class="figure">
+        <img src="images/oldlane-ladder.jpg" alt="灰砖墙、竹梯与木百叶窗、盆栽">
+        <p class="caption">▲ 老巷细节：砖墙、竹梯、木窗与盆栽</p>
+      </div>
+      <div class="prose">
+        <div class="eyebrow">STRUCTURE</div>
+        <h2>站点结构</h2>
+        <p>全站共 6 个页面，全部使用相对路径互相链接，图片统一存放在 <code>images/</code> 目录，避免打包后找不到资源：</p>
+        <p>· <strong>index.html</strong> —— 主页，城市时间轴，串联四个时段<br>
+           · <strong>morning.html</strong> —— 清晨·过早（早餐摊与一桌过早）<br>
+           · <strong>noon.html</strong> —— 午后·校园（梧桐大道与仰望树冠）<br>
+           · <strong>dusk.html</strong> —— 黄昏·江滩（金色江面与桥的剪影）<br>
+           · <strong>night.html</strong> —— 深夜·灯火（蓝调大桥与雨夜灯笼）<br>
+           · <strong>about.html</strong> —— 本页，设计说明</p>
+        <p>技术上使用 HTML + CSS + 原生 JavaScript 编写，采用响应式布局，在手机与电脑上都能正常浏览；滚动淡入动画由 IntersectionObserver 实现。</p>
+      </div>
+    </div>
+
+    <div class="rule reveal"><span>· 致谢 ·</span></div>
+
+    <div class="reveal">
+      <p style="color:var(--ink-soft);max-width:680px;">本站图片为公开网络实景素材，仅用于课程作业学习展示，不用于商业用途。感谢每一位记录城市日常的摄影者。愿我们都能在熟悉的城市里，重新看见日常的美。</p>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="pager">
+      <a href="night.html"><div class="dir">← 上一页</div><div class="title">深夜 · 灯火</div></a>
+      <a class="next" href="index.html"><div class="dir">回到主页 →</div><div class="title">城市时间轴</div></a>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <div>
+        <div class="brand">城市微观察 · 武汉 24 小时</div>
+        <p>一份关于日常城市的个人网页作业 · 图文记录，仅供学习交流</p>
+      </div>
+      <div class="links">
+        <a href="index.html">主页</a>
+        <a href="morning.html">清晨</a>
+        <a href="noon.html">午后</a>
+        <a href="dusk.html">黄昏</a>
+        <a href="night.html">深夜</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
